@@ -7,7 +7,9 @@ This project trains a retail sales forecasting pipeline on a synthetic multi-sto
 - `retail_sales_forecasting.py` - end-to-end pipeline for data generation, feature engineering, training, evaluation, and plots
 - `requirements.txt` - Python dependencies
 - `outputs/` - generated predictions, metrics, and plots after running the script
-- `retail_sales_forecasting.ipynb` - original notebook version kept for reference
+- `notebooks/` - original notebook version kept for reference
+- `docs/` - supporting PDF explanation
+- `archive/original_notebook_outputs/` - older root-level artifacts preserved for history
 
 ## Setup
 
@@ -62,3 +64,4 @@ Running the script creates:
 
 - The project currently uses synthetic data generation because no raw dataset file is included in the repository.
 - The script sets up a local Matplotlib cache to avoid permission issues on restricted environments.
+- Current generated outputs live in `outputs/`; older notebook-generated root artifacts were moved into `archive/original_notebook_outputs/` to keep the project root clean.
